@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T21:00:00Z",
+  "summary": "Mid-December 2026: AlphaFold Kinome (Dec 10) adds 150M+ kinase-signaling predictions to the AlphaFold DB, CASP17 met in Rome (Dec 1-5) with RNA and protein-nucleic acid targets still the hard frontier, and a new benchmark shows frontier coding agents can fold template-rich proteins but fall far behind AlphaFold 3 without templates.",
+  "statusLegend": {
+    "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
+    "works": "Useful in practice with known caveats; check outputs.",
+    "emerging": "Demonstrated in papers or proprietary systems; not yet reliable or widely available.",
+    "notYet": "Open problem: AI does not yet beat traditional methods or does not work."
+  },
+  "areas": [
+    {
+      "id": "structure",
+      "name": "Protein & molecular structure",
+      "symbol": "cube.transparent",
+      "capabilities": [
+        {
+          "id": "structure.monomer",
+          "title": "Single-chain protein structure from sequence",
+          "status": "routine",
+          "detail": "CASP16 assessors described monomer prediction as largely solved. Biohub's ESMFold2 (2026) claims to surpass AlphaFold 3 and released ~1.1 billion predicted structures.",
+          "tools": ["AlphaFold 3", "ESMFold2", "ColabFold"],
+          "lastChanged": "2026-05-27",
+          "evidence": [
+            {"title": "CASP16 Protein Monomer Structure Prediction Assessment (Proteins, 2026)", "url": "https://doi.org/10.1002/prot.70031"},
+            {"title": "Biohub unveils AI world model of proteins (Axios)", "url": "https://axios.com/2026/05/27/zuckerbergs-biohub-unveils-ai-world-model-of-proteins", "date": "2026-05-27"}
+          ]
+        },
+        {
+          "id": "structure.complexes",
+          "title": "Protein complexes and interfaces",
+          "status": "works",
+          "detail": "Best methods reliably pick complex models with accurate interfaces; the AlphaFold Database expanded to proteome-scale complexes in 2026. Accuracy still often falls short of experiment.",
+          "tools": ["AlphaFold 3", "AlphaFold DB complexes"],
+          "lastChanged": "2026-10-01",
+          "evidence": [
+            {"title": "Progress and Bottlenecks for Deep Learning: CASP Round XVI", "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/"},
+            {"title": "AlphaFold can now predict protein complex structures at scale (The Scientist)", "url": "https://www.the-scientist.com/alphafold-can-now-predict-protein-complex-structures-at-scale-74264"}
+          ]
+        },
+        {
+          "id": "structure.ligand-affinity",
+          "title": "Protein-ligand pose and binding affinity",
+          "status": "emerging",
+          "detail": "Isomorphic Labs' IsoDDE (Feb 2026) reports affinity prediction rivaling FEP+ and blind cryptic-pocket discovery, but it is proprietary. Open tools give good poses; reliable open affinity prediction is still unsettled.",
+          "tools": ["IsoDDE (proprietary)", "AlphaFold 3", "Boltz-2"],
+          "lastChanged": "2026-02-10",
+          "evidence": [
+            {"title": "The Isomorphic Labs Drug Design Engine unlocks a new frontier beyond AlphaFold", "url": "https://isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier", "date": "2026-02-10"}
+          ]
+        },
+        {
+          "id": "structure.rna",
+          "title": "RNA structure and protein-nucleic acid complexes",
+          "status": "notYet",
+          "detail": "In CASP16 deep learning was notably unsuccessful for RNA and no better than traditional approaches; CASP17 (2026) specifically targeted non-homologous RNA/DNA and protein-nucleic acid complexes. Watch the CASP17 assessment papers.",
+          "tools": [],
+          "lastChanged": "2026-12-05",
+          "evidence": [
+            {"title": "Progress and Bottlenecks for Deep Learning: CASP Round XVI", "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/"},
+            {"title": "CASP17 call for targets (wwPDB)", "url": "https://pdbj.org/news/CASP17"}
+          ]
+        },
+        {
+          "id": "structure.ensembles",
+          "title": "Conformational ensembles and dynamics",
+          "status": "notYet",
+          "detail": "Without structural templates, alternative conformations are usually of low accuracy. Dynamics is flagged as ready for AI-driven advances but not there yet.",
+          "tools": [],
+          "lastChanged": "2026-01-01",
+          "evidence": [
+            {"title": "Progress and Bottlenecks for Deep Learning: CASP Round XVI", "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/"}
+          ]
+        },
+        {
+          "id": "structure.kinase-signaling",
+          "title": "Which kinase phosphorylates which site",
+          "status": "emerging",
+          "detail": "AlphaFold Kinome (Dec 10, 2026) ranks candidate kinases for phosphosites across 6 species with 150M+ predictions and tiered trust scores. Trained on human and mouse only; live-cell validation shown for one yeast kinase so far.",
+          "tools": ["AlphaFold Kinome"],
+          "lastChanged": "2026-12-10",
+          "evidence": [
+            {"title": "AlphaFold Kinome: Mapping the internal wiring of the cell", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/", "date": "2026-12-10"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Protein & antibody design",
+      "symbol": "wand.and.stars",
+      "capabilities": [
+        {
+          "id": "design.binders",
+          "title": "De novo protein binders and mini-binders",
+          "status": "works",
+          "detail": "Zero-shot binder generation is now tractable across many targets, with lab hit rates high enough for routine campaigns.",
+          "tools": ["RFdiffusion", "BindCraft", "Latent-X"],
+          "lastChanged": "2025-12-01",
+          "evidence": [
+            {"title": "Drug-like antibodies with low immunogenicity designed with Latent-X2 (arXiv)", "url": "https://arxiv.org/abs/2512.20263"}
+          ]
+        },
+        {
+          "id": "design.antibodies",
+          "title": "De novo antibodies (VHH, scFv) with atomic precision",
+          "status": "emerging",
+          "detail": "RFantibody (Nature, Jan 2026) designs antibodies to chosen epitopes; Latent-X2 reports the first low-immunogenicity result for a de novo antibody; Absci Origin-1 targets zero-prior epitopes. Still needs lab screening and affinity maturation.",
+          "tools": ["RFantibody", "Latent-X2", "Origin-1"],
+          "lastChanged": "2026-01-14",
+          "evidence": [
+            {"title": "Atomically accurate de novo design of antibodies with RFdiffusion (Nature)", "url": "https://pubmed.ncbi.nlm.nih.gov/41193805/"},
+            {"title": "Origin-1: generative AI platform for de novo antibody design (Absci)", "url": "https://www.absci.com/wp-content/uploads/2026/01/260114_Origin1_Final_Submission.pdf", "date": "2026-01-14"}
+          ]
+        },
+        {
+          "id": "design.agentic-campaigns",
+          "title": "Autonomous end-to-end design campaigns from a text prompt",
+          "status": "emerging",
+          "detail": "Latent-Y (Mar 2026) ran literature review, epitope choice, design and selection from text and produced lab-confirmed binders without manual intervention.",
+          "tools": ["Latent-Y"],
+          "lastChanged": "2026-03-31",
+          "evidence": [
+            {"title": "Latent-Y: A Lab-Validated Autonomous Agent for De Novo Drug Design", "url": "https://arxiv.org/abs/2603.29727", "date": "2026-03-31"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genomics",
+      "name": "Genomics & variants",
+      "symbol": "barcode",
+      "capabilities": [
+        {
+          "id": "genomics.noncoding-variants",
+          "title": "Effect of noncoding and splicing variants",
+          "status": "works",
+          "detail": "Evo 2 scores all variant types zero-shot and is state of the art on noncoding pathogenicity; AlphaGenome predicts thousands of regulatory tracks from 1 Mb of sequence. Useful for prioritisation, not a clinical call on its own.",
+          "tools": ["Evo 2", "AlphaGenome", "AlphaMissense"],
+          "lastChanged": "2026-03-01",
+          "evidence": [
+            {"title": "Genome modelling and design across all domains of life with Evo 2 (Nature)", "url": "https://pubmed.ncbi.nlm.nih.gov/41781614/"},
+            {"title": "AlphaGenome (Google DeepMind)", "url": "https://deepmind.google/en/blog/alphagenome-ai-for-better-understanding-the-genome/", "date": "2025-06-25"}
+          ]
+        },
+        {
+          "id": "genomics.generation",
+          "title": "Generating whole genomes and regulatory DNA",
+          "status": "emerging",
+          "detail": "Evo 2 generates mitochondrial, prokaryotic and eukaryotic sequences at genome scale and experimentally validated chromatin-accessibility patterns; fine-tuned on phages it beats Evo 1.",
+          "tools": ["Evo 2"],
+          "lastChanged": "2026-03-01",
+          "evidence": [
+            {"title": "Evo 2: One Year Later (Arc Institute)", "url": "https://arcinstitute.org/news/evo-2-one-year-later"}
+          ]
+        },
+        {
+          "id": "genomics.one-model",
+          "title": "One genomic language model that wins every task",
+          "status": "notYet",
+          "detail": "Benchmark reviews find no single gLM dominates; task-specific design and pretraining data often matter more than scale.",
+          "tools": [],
+          "lastChanged": "2026-01-01",
+          "evidence": [
+            {"title": "Genomic language models review (Mol Syst Biol)", "url": "https://link.springer.com/article/10.1038/s44320-025-00184-4"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "singlecell",
+      "name": "Single-cell & virtual cell",
+      "symbol": "circle.hexagongrid",
+      "capabilities": [
+        {
+          "id": "singlecell.embeddings",
+          "title": "Cell embeddings and cell-type annotation",
+          "status": "works",
+          "detail": "Foundation models help most in low-data settings; with abundant labels, simple expression baselines often match them. Arc's Stack adds in-context learning without fine-tuning.",
+          "tools": ["Stack", "UCE", "scGPT", "scVI"],
+          "lastChanged": "2026-06-01",
+          "evidence": [
+            {"title": "Stack: simulating cellular conditions via prompting (Arc Institute)", "url": "https://arcinstitute.org/news/foundation-model-stack"}
+          ]
+        },
+        {
+          "id": "singlecell.perturbation-unseen",
+          "title": "Predicting perturbation responses in unseen cell types",
+          "status": "emerging",
+          "detail": "Virtual Cell Challenge 2026 asked for zero-shot predictions in held-out cell lines. Hybrid approaches won in 2025, and organisers say the field still has a way to go.",
+          "tools": ["State", "CellularAI", "Lingshu-Cell"],
+          "lastChanged": "2026-12-01",
+          "evidence": [
+            {"title": "The 2026 Virtual Cell Challenge (Arc Institute)", "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026"},
+            {"title": "Virtual Cell Challenge 2025 wrap-up", "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up"}
+          ]
+        },
+        {
+          "id": "singlecell.full-virtual-cell",
+          "title": "A virtual cell that can replace a Perturb-seq experiment",
+          "status": "notYet",
+          "detail": "The explicit goal of the challenge (can a model stand in for an experiment?) has not been met.",
+          "tools": [],
+          "lastChanged": "2026-12-01",
+          "evidence": [
+            {"title": "Virtual Cell Challenge coverage (GenomeWeb)", "url": "https://www.genomeweb.com/node/646871"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "name": "AI agents & automation",
+      "symbol": "cpu",
+      "capabilities": [
+        {
+          "id": "agents.scrnaseq",
+          "title": "Agent runs a full scRNA-seq analysis in a notebook",
+          "status": "emerging",
+          "detail": "CellVoyager (Nature Methods, Mar 2026) autonomously generates and runs analyses and finds new insights; BioMedAgent (Nat Biomed Eng, Mar 2026) learns to chain bioinformatics tools.",
+          "tools": ["CellVoyager", "BioMedAgent", "Biomni"],
+          "lastChanged": "2026-03-30",
+          "evidence": [
+            {"title": "CellVoyager (Nature Methods)", "url": "https://neuroscience.stanford.edu/node/5300", "date": "2026-03-17"},
+            {"title": "BioMedAgent (Nat Biomed Eng)", "url": "https://pubmed.ncbi.nlm.nih.gov/41912700/", "date": "2026-03-30"}
+          ]
+        },
+        {
+          "id": "agents.folding-without-nn",
+          "title": "Coding agents folding proteins without structure networks",
+          "status": "notYet",
+          "detail": "Dream-Folding-Bench (Dec 2026): the best of 12 frontier agents approaches AlphaFold 3 only when close templates exist; on template-free targets it scores under half of AF3.",
+          "tools": [],
+          "lastChanged": "2026-12-03",
+          "evidence": [
+            {"title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own? (arXiv 2612.05675)", "url": "https://arxiv.org/abs/2612.05675", "date": "2026-12-03"}
+          ]
+        },
+        {
+          "id": "agents.benchmarks",
+          "title": "Standard benchmarks for bioinformatics agents",
+          "status": "emerging",
+          "detail": "BioAgent Bench and similar suites now test multi-step pipelines; results vary widely by domain.",
+          "tools": ["BioAgent Bench"],
+          "lastChanged": "2026-03-08",
+          "evidence": [
+            {"title": "BioAgent Bench (arXiv 2601.21800)", "url": "https://arxiv.org/abs/2601.21800"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinic",
+      "name": "Drug discovery & clinic",
+      "symbol": "pills",
+      "capabilities": [
+        {
+          "id": "clinic.ai-drug-phase3",
+          "title": "AI-found target + AI-designed molecule in Phase 3",
+          "status": "works",
+          "detail": "Insilico's rentosertib (TNIK inhibitor, IPF) started Phase III in July 2026 (320 patients, 52 weeks); MindRank's MDR-001 is in Phase 3 in China.",
+          "tools": ["Pharma.AI", "Chemistry42"],
+          "lastChanged": "2026-09-01",
+          "evidence": [
+            {"title": "Insilico initiates Phase III of rentosertib", "url": "https://insilico.com/news/xmjsn4l091", "date": "2026-07-07"},
+            {"title": "MindRank Phase 3 (SCMP)", "url": "https://www.scmp.com/tech/tech-trends/article/3338618/mindrank-phase-3-trial-chinas-first-ai-assisted-new-drug-cutting-rd-costs-60"}
+          ]
+        },
+        {
+          "id": "clinic.approved-ai-drug",
+          "title": "An approved drug discovered and designed by AI",
+          "status": "notYet",
+          "detail": "No AI-designed drug is approved yet; companies target approvals around 2028-2030.",
+          "tools": [],
+          "lastChanged": "2026-12-14",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {"id": "alphafold3", "name": "AlphaFold 3", "org": "Google DeepMind / Isomorphic", "category": "Structure", "access": "open-weights (academic)", "url": "https://github.com/google-deepmind/alphafold3", "github": "google-deepmind/alphafold3"},
+    {"id": "alphafold-kinome", "name": "AlphaFold Kinome", "org": "Google DeepMind", "category": "Structure", "access": "precomputed DB (non-commercial)", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"},
+    {"id": "esmfold2", "name": "ESMFold2 / ESM Atlas", "org": "Biohub", "category": "Structure", "access": "open", "url": "https://axios.com/2026/05/27/zuckerbergs-biohub-unveils-ai-world-model-of-proteins"},
+    {"id": "boltz", "name": "Boltz", "org": "MIT", "category": "Structure", "access": "open", "url": "https://github.com/jwohlwend/boltz", "github": "jwohlwend/boltz"},
+    {"id": "chai", "name": "Chai-1 / Chai lab", "org": "Chai Discovery", "category": "Structure", "access": "open", "url": "https://github.com/chaidiscovery/chai-lab", "github": "chaidiscovery/chai-lab"},
+    {"id": "colabfold", "name": "ColabFold", "org": "Community", "category": "Structure", "access": "open", "url": "https://github.com/sokrypton/ColabFold", "github": "sokrypton/ColabFold"},
+    {"id": "isodde", "name": "IsoDDE", "org": "Isomorphic Labs", "category": "Drug design", "access": "proprietary", "url": "https://www.isomorphiclabs.com/our-tech"},
+    {"id": "rfantibody", "name": "RFantibody", "org": "Institute for Protein Design", "category": "Design", "access": "open", "url": "https://github.com/RosettaCommons/RFantibody", "github": "RosettaCommons/RFantibody"},
+    {"id": "bindcraft", "name": "BindCraft", "org": "EPFL", "category": "Design", "access": "open", "url": "https://github.com/martinpacesa/BindCraft", "github": "martinpacesa/BindCraft"},
+    {"id": "latent-x2", "name": "Latent-X2 / Latent-Y", "org": "Latent Labs", "category": "Design", "access": "web platform", "url": "https://platform.latentlabs.com"},
+    {"id": "evo2", "name": "Evo 2", "org": "Arc Institute / NVIDIA", "category": "Genomics", "access": "open", "url": "https://github.com/ArcInstitute/evo2", "github": "ArcInstitute/evo2"},
+    {"id": "alphagenome", "name": "AlphaGenome", "org": "Google DeepMind", "category": "Genomics", "access": "API (non-commercial)", "url": "https://github.com/google-deepmind/alphagenome", "github": "google-deepmind/alphagenome"},
+    {"id": "state", "name": "State", "org": "Arc Institute", "category": "Single-cell", "access": "open", "url": "https://github.com/ArcInstitute/state", "github": "ArcInstitute/state"},
+    {"id": "scgpt", "name": "scGPT", "org": "Bo Wang lab", "category": "Single-cell", "access": "open", "url": "https://github.com/bowang-lab/scGPT", "github": "bowang-lab/scGPT"},
+    {"id": "biomni", "name": "Biomni", "org": "Stanford", "category": "Agents", "access": "open", "url": "https://github.com/snap-stanford/Biomni", "github": "snap-stanford/Biomni"},
+    {"id": "cellvoyager", "name": "CellVoyager", "org": "Stanford (Zou lab)", "category": "Agents", "access": "paper", "url": "https://neuroscience.stanford.edu/node/5300"}
+  ],
+  "digest": [
+    {"id": "2026-12-10-alphafold-kinome", "date": "2026-12-10", "kind": "release", "title": "AlphaFold Kinome released", "summary": "150M+ kinase-substrate predictions across humans and five model organisms, free in the AlphaFold DB for non-commercial research.", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/", "source": "Google DeepMind", "areaIds": ["structure"], "capabilityIds": ["structure.kinase-signaling"]},
+    {"id": "2026-12-05-casp17", "date": "2026-12-05", "kind": "benchmark", "title": "CASP17 conference wraps in Rome", "summary": "269 groups registered. Focus areas were where deep learning has not yet delivered: RNA/DNA, protein-nucleic acid complexes, membrane proteins, ligands. A Nankai University + Tianjin supercomputing team reported several first places.", "url": "https://predictioncenter.org/casp17", "source": "Prediction Center", "areaIds": ["structure"], "capabilityIds": ["structure.rna"]},
+    {"id": "2026-12-03-dream-folding-bench", "date": "2026-12-03", "kind": "paper", "title": "Can coding agents fold proteins on their own?", "summary": "Twelve frontier agents tested on CASP16 targets: close to AF3 with templates, under half of AF3 without.", "url": "https://arxiv.org/abs/2612.05675", "source": "arXiv", "areaIds": ["agents", "structure"], "capabilityIds": ["agents.folding-without-nn"]},
+    {"id": "2026-09-01-rentosertib-ph3-dosing", "date": "2026-09-01", "kind": "news", "title": "First patient dosed in rentosertib Phase 3", "summary": "GENESIS-IPF-3 is randomized, double-blind and placebo-controlled.", "url": "https://www.mdlinx.com/article/the-most-exciting-generative-ai-driven-drugs-showing-promise-in-current-rcts/nlHM7hkQbglNpVEZHGN7x", "source": "MDLinx", "areaIds": ["clinic"], "capabilityIds": ["clinic.ai-drug-phase3"]},
+    {"id": "2026-05-27-esmfold2", "date": "2026-05-27", "kind": "release", "title": "Biohub releases ESMFold2 and a 6.8B-protein atlas", "summary": "Structure model, protein language model and 1.1B predicted structures.", "url": "https://axios.com/2026/05/27/zuckerbergs-biohub-unveils-ai-world-model-of-proteins", "source": "Axios", "areaIds": ["structure"], "capabilityIds": ["structure.monomer"]},
+    {"id": "2026-02-10-isodde", "date": "2026-02-10", "kind": "release", "title": "Isomorphic Labs unveils IsoDDE", "summary": "Proprietary engine beyond AF3: affinity prediction, cryptic pockets, antibody interfaces.", "url": "https://isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier", "source": "Isomorphic Labs", "areaIds": ["structure", "clinic"], "capabilityIds": ["structure.ligand-affinity"]}
+  ]
+}

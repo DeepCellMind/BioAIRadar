@@ -1,0 +1,8 @@
+.DS_Store
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+BioAIRadar.xcodeproj/
+App/Info.plist
+__pycache__/
