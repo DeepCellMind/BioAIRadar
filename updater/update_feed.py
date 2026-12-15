@@ -205,7 +205,8 @@ def ask_claude(feed: dict, candidates: list[dict], today: str) -> dict | None:
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         return None
-    model = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
+    # GitHub passes an unset repository variable as "", so fall back on empty too.
+    model = os.environ.get("ANTHROPIC_MODEL", "").strip() or "claude-sonnet-5-5"
     capmap = [
         {"areaId": a["id"], "id": c["id"], "title": c["title"], "status": c["status"], "detail": c["detail"]}
         for a in feed["areas"] for c in a["capabilities"]
@@ -244,6 +245,10 @@ Pick 3-12 digest items (fewer on a quiet day). Use empty lists when nothing qual
     try:
         with urllib.request.urlopen(req, timeout=180) as resp:
             data = json.loads(resp.read())
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:500]
+        print(f"[warn] Claude call failed (HTTP {exc.code}, model={model!r}): {detail}", file=sys.stderr)
+        return None
     except Exception as exc:
         print(f"[warn] Claude call failed, falling back to keyword mode: {exc}", file=sys.stderr)
         return None
