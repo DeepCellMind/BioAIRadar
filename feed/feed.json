@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:20:01Z",
-  "summary": "A quiet day with no status changes. The most relevant item is a preprint (BaGround) showing that general-purpose LLMs can sometimes pick antibody binders from sequence but cannot rank affinity. The other items are incremental method papers, and most of the PubMed entries have no abstract, so they cannot support a change.",
+  "generatedAt": "2026-12-16T16:04:09Z",
+  "summary": "A quiet day: the new items are mostly method papers, reviews and application studies, and none carries enough evidence to change a capability status. Titles are all we have (no abstracts), so the map stays as it is. A few items are worth watching: an open flexibility-simulation tool, a Nature Methods protein-representation model, and an external validation of foundation-model regulatory networks.",
   "statusLegend": {
     "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
     "works": "Useful in practice with known caveats; check outputs.",
@@ -585,6 +585,47 @@
       ]
     },
     {
+      "id": "2026-12-15-mixture-of-experts-protein-representations",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "Mixture-of-experts protein representations",
+      "summary": "A Nat Methods paper proposes a mixture-of-experts model for protein representation, described as efficient and interpretable. Without the abstract, it is not clear whether it beats existing protein language models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193632/",
+      "source": "PubMed · Nat Methods",
+      "areaIds": [
+        "structure",
+        "design"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-15-folding-dynamics-of-a-de-novo-designed-repeat-pr",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "Folding dynamics of a de novo designed repeat protein",
+      "summary": "An ACS Nano study of how intra-protein interfaces control folding dynamics and mechanical stability in a designed repeat protein. It shows what designed proteins do physically, but it does not show that AI can predict this.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187596/",
+      "source": "PubMed · ACS Nano",
+      "areaIds": [
+        "design",
+        "structure"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-15-mvkcat-et-enzyme-turnover-number-prediction",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "MVKcat-ET enzyme turnover number prediction",
+      "summary": "A tree-based multi-view model predicts enzyme kcat values. It is a modest incremental advance in enzyme property prediction, and the map has no matching capability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192021/",
+      "source": "PubMed · IEEE Trans Comput Biol Bioinform",
+      "areaIds": [
+        "design"
+      ],
+      "capabilityIds": []
+    },
+    {
       "id": "2026-12-14-improved-inference-of-multiscale-sequence-statis",
       "date": "2026-12-14",
       "kind": "paper",
@@ -748,6 +789,37 @@
       ]
     },
     {
+      "id": "2026-12-10-external-validation-of-foundation-model-gene-reg",
+      "date": "2026-12-10",
+      "kind": "paper",
+      "title": "External validation of foundation-model gene regulatory networks",
+      "summary": "Checks networks inferred by foundation models against perturbation data, ChIP-Seq binding and essential-gene agreement. This kind of independent testing is what the virtual-cell goal needs, but the title gives no result.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193895/",
+      "source": "PubMed · BMC Bioinformatics",
+      "areaIds": [
+        "singlecell"
+      ],
+      "capabilityIds": [
+        "singlecell.full-virtual-cell"
+      ]
+    },
+    {
+      "id": "2026-12-10-review-ai-in-drug-discovery-and-virtual-screenin",
+      "date": "2026-12-10",
+      "kind": "paper",
+      "title": "Review: AI in drug discovery and virtual screening",
+      "summary": "A critical review tracing the path from classical computer-aided drug design to deep learning. As a review, it adds no new evidence for the ligand-affinity status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190142/",
+      "source": "PubMed · Drug Des Devel Ther",
+      "areaIds": [
+        "structure",
+        "clinic"
+      ],
+      "capabilityIds": [
+        "structure.ligand-affinity"
+      ]
+    },
+    {
       "id": "2026-12-08-stable-esmc-a-lightweight-transformer-framework-",
       "date": "2026-12-08",
       "kind": "paper",
@@ -848,12 +920,55 @@
       ]
     },
     {
+      "id": "2026-11-30-cabs-flex-standalone-3-released",
+      "date": "2026-11-30",
+      "kind": "paper",
+      "title": "CABS-flex standalone 3 released",
+      "summary": "An open command-line package for coarse-grained protein flexibility simulation, peptide modelling and protein-peptide docking. It is a useful open tool for near-native dynamics, but it is a simulation method and not evidence that AI predicts ensembles reliably.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192998/",
+      "source": "PubMed · Bioinformatics",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ensembles"
+      ]
+    },
+    {
+      "id": "2026-11-30-generative-plus-discriminative-evidence-for-vari",
+      "date": "2026-11-30",
+      "kind": "paper",
+      "title": "Generative plus discriminative evidence for variant post-filtering",
+      "summary": "A Frontiers in Bioinformatics method that combines generative and discriminative signals to filter variant calls. It is incremental and fits the existing picture of ML as a prioritisation aid.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189513/",
+      "source": "PubMed · Front Bioinform",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": [
+        "genomics.noncoding-variants"
+      ]
+    },
+    {
       "id": "2026-11-05-geometric-deep-learning-for-enzyme-kinetic-chang",
       "date": "2026-11-05",
       "kind": "paper",
       "title": "Geometric deep learning for enzyme kinetic changes on mutation",
       "summary": "A peer-reviewed Nature Communications paper that models how mutations change enzyme kinetic parameters, for use in enzyme engineering. The abstract is not provided, so effect size and generality are unclear. It is a relevant signal for protein engineering but not enough to change any tracked status.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43187601/",
+      "source": "PubMed · Nat Commun",
+      "areaIds": [
+        "design"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-11-05-language-model-informed-coacervate-vesicle-desig",
+      "date": "2026-11-05",
+      "kind": "paper",
+      "title": "Language-model-informed coacervate vesicle design",
+      "summary": "A Nat Commun paper uses a language model to guide minimal designs of functional coacervate vesicles, a materials-style use of protein or peptide language models. It is an application example and does not bear on the tracked capabilities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193475/",
       "source": "PubMed · Nat Commun",
       "areaIds": [
         "design"
