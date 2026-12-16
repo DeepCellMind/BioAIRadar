@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:15:49Z",
-  "summary": "2026-12-15: 12 new AI-for-bioinformatics items collected automatically (no AI review today, so capability statuses were not changed).",
+  "generatedAt": "2026-12-16T01:20:01Z",
+  "summary": "A quiet day with no status changes. The most relevant item is a preprint (BaGround) showing that general-purpose LLMs can sometimes pick antibody binders from sequence but cannot rank affinity. The other items are incremental method papers, and most of the PubMed entries have no abstract, so they cannot support a change.",
   "statusLegend": {
     "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
     "works": "Useful in practice with known caveats; check outputs.",
@@ -570,6 +570,21 @@
   ],
   "digest": [
     {
+      "id": "2026-12-15-mutation-informed-sequence-learning-for-proteome",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "Mutation-informed sequence learning for proteome-scale interaction grammar",
+      "summary": "A PLoS Computational Biology paper on learning a proteome-wide grammar of molecular interactions from mutation data. The abstract is missing, so claims cannot be assessed. It is worth following for sequence-based interaction prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191761/",
+      "source": "PubMed · PLoS Comput Biol",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.complexes"
+      ]
+    },
+    {
       "id": "2026-12-14-improved-inference-of-multiscale-sequence-statis",
       "date": "2026-12-14",
       "kind": "paper",
@@ -616,6 +631,49 @@
       "summary": "",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43184802/",
       "source": "PubMed · Breast Cancer Res Treat",
+      "areaIds": [
+        "agents"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-14-baground-llms-vs-folding-models-for-antibody-bin",
+      "date": "2026-12-14",
+      "kind": "paper",
+      "title": "BaGround: LLMs vs folding models for antibody binding",
+      "summary": "A preprint benchmarking 12 frontier LLMs against protein folding models on 136 antibody-antigen targets. Most LLMs were near chance on patent tasks, but one beat all six folding models at binder-vs-decoy discrimination. Affinity ranking was weak for both classes, so it does not change the antibody design status.",
+      "url": "https://arxiv.org/abs/2612.21346v1",
+      "source": "arXiv",
+      "areaIds": [
+        "design",
+        "structure"
+      ],
+      "capabilityIds": [
+        "design.antibodies",
+        "structure.ligand-affinity"
+      ]
+    },
+    {
+      "id": "2026-12-14-guesser-evidential-gnn-for-mutation-stability",
+      "date": "2026-12-14",
+      "kind": "paper",
+      "title": "GUESSER: evidential GNN for mutation stability",
+      "summary": "A preprint on a structure-based graph network that predicts stability changes for single and double mutants and gives uncertainty estimates. It reports approaching pretrained single-mutant predictors and matching double-mutant accuracy on MegaScale. The uncertainty and interpretability angle is useful, but it is an early benchmark result.",
+      "url": "https://doi.org/10.64898/2026.12.09.771351",
+      "source": "bioRxiv",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-14-vitakernels-agentic-gpu-kernel-optimization-for-",
+      "date": "2026-12-14",
+      "kind": "paper",
+      "title": "VitaKernels: agentic GPU kernel optimization for life-science models",
+      "summary": "A preprint with a two-level benchmark drawn from 54 biological AI models, aimed at agent-written GPU kernels that speed up inference without changing the learned computation. It is infrastructure work rather than a new biological capability.",
+      "url": "https://arxiv.org/abs/2612.22237v1",
+      "source": "arXiv",
       "areaIds": [
         "agents"
       ],
@@ -756,6 +814,49 @@
       "source": "PubMed · Alzheimers Dement",
       "areaIds": [
         "agents"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-01-5utrnet-designing-high-efficiency-5-utrs-for-mrn",
+      "date": "2026-12-01",
+      "kind": "paper",
+      "title": "5UTRnet: designing high-efficiency 5' UTRs for mRNA",
+      "summary": "A deep learning model for designing 5' UTRs in mRNA therapeutics, published in Acta Pharm Sin B. It is a task-specific regulatory-sequence design tool and fits the picture that targeted models matter more than a single universal one. No abstract is available, so wet-lab validation is unconfirmed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189425/",
+      "source": "PubMed · Acta Pharm Sin B",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": [
+        "genomics.generation"
+      ]
+    },
+    {
+      "id": "2026-11-30-foundation-model-guided-single-cell-mapping-in-m",
+      "date": "2026-11-30",
+      "kind": "paper",
+      "title": "Foundation-model-guided single-cell mapping in MASLD",
+      "summary": "An applied study using a single-cell foundation model to map inflammatory remodeling in MASLD progression. It shows these models being used in practice for cell mapping, in line with the current 'works' rating for embeddings and annotation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189314/",
+      "source": "PubMed · Front Immunol",
+      "areaIds": [
+        "singlecell"
+      ],
+      "capabilityIds": [
+        "singlecell.embeddings"
+      ]
+    },
+    {
+      "id": "2026-11-05-geometric-deep-learning-for-enzyme-kinetic-chang",
+      "date": "2026-11-05",
+      "kind": "paper",
+      "title": "Geometric deep learning for enzyme kinetic changes on mutation",
+      "summary": "A peer-reviewed Nature Communications paper that models how mutations change enzyme kinetic parameters, for use in enzyme engineering. The abstract is not provided, so effect size and generality are unclear. It is a relevant signal for protein engineering but not enough to change any tracked status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187601/",
+      "source": "PubMed · Nat Commun",
+      "areaIds": [
+        "design"
       ],
       "capabilityIds": []
     },
