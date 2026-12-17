@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:04:09Z",
-  "summary": "A quiet day: the new items are mostly method papers, reviews and application studies, and none carries enough evidence to change a capability status. Titles are all we have (no abstracts), so the map stays as it is. A few items are worth watching: an open flexibility-simulation tool, a Nature Methods protein-representation model, and an external validation of foundation-model regulatory networks.",
+  "generatedAt": "2026-12-17T11:45:20Z",
+  "summary": "A quiet day. The one status change is a Nature paper on conformational ensemble prediction for multidomain proteins and complexes, so that capability moves from notYet to emerging. The rest are preprints and method papers (RNA structure, gene calling, protein design, allostery), none strong enough to change a status.",
   "statusLegend": {
     "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
     "works": "Useful in practice with known caveats; check outputs.",
@@ -98,14 +98,19 @@
         {
           "id": "structure.ensembles",
           "title": "Conformational ensembles and dynamics",
-          "status": "notYet",
-          "detail": "Without structural templates, alternative conformations are usually of low accuracy. Dynamics is flagged as ready for AI-driven advances but not there yet.",
+          "status": "emerging",
+          "detail": "A Nature paper (Dec 16, 2026) reports conformational ensemble prediction for multidomain proteins and complexes, so a peer-reviewed demonstration now exists. Only the title was seen, so accuracy against experiment and public availability are unverified. Without templates, alternative conformations were generally low-accuracy until now.",
           "tools": [],
-          "lastChanged": "2026-01-01",
+          "lastChanged": "2026-12-17",
           "evidence": [
             {
               "title": "Progress and Bottlenecks for Deep Learning: CASP Round XVI",
               "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/"
+            },
+            {
+              "title": "Conformational ensemble prediction for multidomain proteins and complexes.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43199585/",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -570,6 +575,51 @@
   ],
   "digest": [
     {
+      "id": "2026-12-16-conformational-ensemble-prediction-for-multidoma",
+      "date": "2026-12-16",
+      "kind": "paper",
+      "title": "Conformational ensemble prediction for multidomain proteins and complexes (Nature)",
+      "summary": "A peer-reviewed Nature paper on predicting conformational ensembles of multidomain proteins and complexes. Only the title is available, so accuracy, benchmarks and availability still need checking.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199585/",
+      "source": "PubMed · Nature",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ensembles"
+      ]
+    },
+    {
+      "id": "2026-12-16-vizsla-frozen-rna-foundation-models-plus-thermod",
+      "date": "2026-12-16",
+      "kind": "paper",
+      "title": "Vizsla: frozen RNA foundation models plus thermodynamic pairing for secondary structure",
+      "summary": "A preprint that decodes base-pair maps from frozen RNA foundation models and refines them iteratively. It claims better generalisation to unfamiliar RNA families. It is not yet peer reviewed, so RNA structure stays an open problem.",
+      "url": "https://arxiv.org/abs/2612.25654v1",
+      "source": "arXiv",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.rna"
+      ]
+    },
+    {
+      "id": "2026-12-16-attention-maps-as-a-window-into-allostery-cell-s",
+      "date": "2026-12-16",
+      "kind": "paper",
+      "title": "Attention maps as a window into allostery (Cell Systems)",
+      "summary": "Peer-reviewed work on reading allosteric information from model attention maps. No abstract is available, so the evidence is too thin to affect any status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198500/",
+      "source": "PubMed · Cell Syst",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ensembles"
+      ]
+    },
+    {
       "id": "2026-12-15-mutation-informed-sequence-learning-for-proteome",
       "date": "2026-12-15",
       "kind": "paper",
@@ -624,6 +674,65 @@
         "design"
       ],
       "capabilityIds": []
+    },
+    {
+      "id": "2026-12-15-skuld-prokaryotic-gene-caller-combining-genome-s",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "Skuld: prokaryotic gene caller combining genome statistics, profiles and a protein language model",
+      "summary": "An open-source gene caller that reports fewer missed conserved genes and fewer false calls than Prodigal and GeneMarkS-2 on 611 held-out genomes. It is a preprint, and the benchmark is the authors' own.",
+      "url": "https://arxiv.org/abs/2612.25540v1",
+      "source": "arXiv",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-15-protscribe-bounded-recursive-self-improvement-in",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "ProtScribe: bounded recursive self-improvement in protein design",
+      "summary": "A 9B-parameter model that generates protein sequences from natural-language function descriptions. It uses synthetic data and a knowledge graph to find and target its own failures. This is a preprint with no wet-lab validation in the visible abstract.",
+      "url": "https://doi.org/10.64898/2026.12.01.770703",
+      "source": "bioRxiv",
+      "areaIds": [
+        "design"
+      ],
+      "capabilityIds": [
+        "design.agentic-campaigns"
+      ]
+    },
+    {
+      "id": "2026-12-15-epic-sequence-based-antibody-antigen-contact-par",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "EPIC: sequence-based antibody-antigen contact, paratope and epitope prediction",
+      "summary": "A multi-task model that combines protein language model embeddings with geometry from predicted monomer structures. It predicts antibody-antigen interfaces without experimental structures. It is a preprint and relevant to antibody design pipelines.",
+      "url": "https://arxiv.org/abs/2612.23929v1",
+      "source": "arXiv",
+      "areaIds": [
+        "design",
+        "structure"
+      ],
+      "capabilityIds": [
+        "design.antibodies"
+      ]
+    },
+    {
+      "id": "2026-12-15-allosteric-pathways-revisited-conduction-without",
+      "date": "2026-12-15",
+      "kind": "paper",
+      "title": "Allosteric pathways revisited: conduction without a dominant path",
+      "summary": "Builds residue networks from force-field energies, contacts and protein language model responses to study allosteric signal propagation. It suggests there is no single dominant pathway. It is a preprint.",
+      "url": "https://arxiv.org/abs/2612.25498v1",
+      "source": "arXiv",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ensembles"
+      ]
     },
     {
       "id": "2026-12-14-improved-inference-of-multiscale-sequence-statis",
@@ -833,6 +942,21 @@
       "capabilityIds": []
     },
     {
+      "id": "2026-12-08-riboloop-parameter-efficient-interpretable-rna-f",
+      "date": "2026-12-08",
+      "kind": "paper",
+      "title": "RiboLoop: parameter-efficient, interpretable RNA foundation model",
+      "summary": "A new RNA foundation model listed on PubMed with no abstract available. It is worth watching alongside the CASP17 RNA results, but gives no evidence yet.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200908/",
+      "source": "PubMed · ArXiv",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.rna"
+      ]
+    },
+    {
       "id": "2026-12-05-casp17",
       "date": "2026-12-05",
       "kind": "benchmark",
@@ -1035,5 +1159,14 @@
       ]
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "date": "2026-12-17",
+      "capabilityId": "structure.ensembles",
+      "title": "Conformational ensembles and dynamics",
+      "from": "notYet",
+      "to": "emerging",
+      "reason": "A peer-reviewed Nature paper directly addresses ensemble prediction, which moves the area from open problem to demonstrated but unproven. I am cautious because I have only the title."
+    }
+  ]
 }
