@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:45:20Z",
-  "summary": "A quiet day. The one status change is a Nature paper on conformational ensemble prediction for multidomain proteins and complexes, so that capability moves from notYet to emerging. The rest are preprints and method papers (RNA structure, gene calling, protein design, allostery), none strong enough to change a status.",
+  "generatedAt": "2026-12-18T11:26:49Z",
+  "summary": "A quiet day with no changes to the capability map. The items were mostly incremental tools and reviews, many with only titles visible and no abstracts, which isn't enough to move any status. The most relevant are a splicing-variant preprint (LORIS) and two peer-reviewed protein language model papers whose results we haven't seen.",
   "statusLegend": {
     "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
     "works": "Useful in practice with known caveats; check outputs.",
@@ -575,6 +575,58 @@
   ],
   "digest": [
     {
+      "id": "2026-12-17-sparse-experts-protein-language-model-nature-met",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "Sparse-experts protein language model (Nature Methods)",
+      "summary": "A peer-reviewed paper on an efficient, interpretable protein language model built on sparse experts. Only the title was available, so performance and any structural impact are unverified.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206570/",
+      "source": "PubMed · Nat Methods",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-17-multimodal-llm-for-protein-function-prediction-n",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "Multimodal LLM for protein function prediction (Nat Struct Mol Biol)",
+      "summary": "A peer-reviewed paper on a multimodal large language model for predicting protein function. No abstract was seen, so benchmark strength and availability are unknown. It is worth following up.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206546/",
+      "source": "PubMed · Nat Struct Mol Biol",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-17-deepcds-ab-initio-coding-sequence-prediction-in-",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "DeepCDS: ab initio coding-sequence prediction in short metagenomic reads",
+      "summary": "A deep learning gene finder aimed at prokaryotic metagenomic short reads. It is a tool-level advance, and the abstract was not available to assess accuracy against existing gene callers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207910/",
+      "source": "PubMed · Comput Struct Biotechnol J",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-17-physionet-challenge-2026-screening-for-cognitive",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "PhysioNet Challenge 2026: screening for cognitive impairment from sleep studies",
+      "summary": "A comparison of 41 submissions evaluated on a held-out institution, with LLM-assisted tracing of training and inference code to identify modelling choices. It is clinical AI rather than bioinformatics proper, so no mapped capability changes.",
+      "url": "https://arxiv.org/abs/2612.29308v1",
+      "source": "arXiv",
+      "areaIds": [
+        "agents"
+      ],
+      "capabilityIds": []
+    },
+    {
       "id": "2026-12-16-conformational-ensemble-prediction-for-multidoma",
       "date": "2026-12-16",
       "kind": "paper",
@@ -618,6 +670,34 @@
       "capabilityIds": [
         "structure.ensembles"
       ]
+    },
+    {
+      "id": "2026-12-16-loris-fine-tuning-on-lncrna-to-cut-reading-frame",
+      "date": "2026-12-16",
+      "kind": "paper",
+      "title": "LORIS: fine-tuning on lncRNA to cut reading-frame bias in splicing predictors",
+      "summary": "Splicing predictors tend to latch onto the three-base periodicity of coding sequence. LORIS fine-tunes them on spliced long non-coding RNAs, which lack that signal. It reportedly improved variant-effect prediction in 22 of 25 model-benchmark comparisons. This is a preprint and a refinement of an existing capability, so no status change.",
+      "url": "https://doi.org/10.64898/2026.12.14.773968",
+      "source": "bioRxiv",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": [
+        "genomics.noncoding-variants"
+      ]
+    },
+    {
+      "id": "2026-12-16-trapiche-biome-classification-combining-text-and",
+      "date": "2026-12-16",
+      "kind": "paper",
+      "title": "Trapiche: biome classification combining text and taxonomic profiles",
+      "summary": "A preprint that predicts metagenome biome lineages by combining a language model on study descriptions with a community-embedding network. It targets inconsistent repository metadata. It is useful for metagenomics curation but not tied to a tracked capability.",
+      "url": "https://doi.org/10.64898/2026.12.14.773876",
+      "source": "bioRxiv",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": []
     },
     {
       "id": "2026-12-15-mutation-informed-sequence-learning-for-proteome",
@@ -1096,6 +1176,19 @@
       "source": "PubMed · Nat Commun",
       "areaIds": [
         "design"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-11-02-geneml-deep-learning-gene-annotation-across-fung",
+      "date": "2026-11-02",
+      "kind": "paper",
+      "title": "geneML: deep-learning gene annotation across fungal species",
+      "summary": "A Briefings in Bioinformatics paper on gene annotation in diverse fungi. It is incremental, and no abstract was available to check how well it generalises across species.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197958/",
+      "source": "PubMed · Brief Bioinform",
+      "areaIds": [
+        "genomics"
       ],
       "capabilityIds": []
     },
