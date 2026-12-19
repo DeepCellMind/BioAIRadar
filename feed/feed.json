@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:26:49Z",
-  "summary": "A quiet day with no changes to the capability map. The items were mostly incremental tools and reviews, many with only titles visible and no abstracts, which isn't enough to move any status. The most relevant are a splicing-variant preprint (LORIS) and two peer-reviewed protein language model papers whose results we haven't seen.",
+  "generatedAt": "2026-12-19T10:50:51Z",
+  "summary": "A quiet day with no evidence strong enough to change any capability status. The most relevant items are a preprint on open-source physics/ML prediction of antibody-antigen off-rates (MAHLER) and a preprint on generative design of signal peptides (STAMPS). Most other items are PubMed titles with no abstracts, so they cannot support changes.",
   "statusLegend": {
     "routine": "Solved well enough for everyday use; experiment is mostly confirmation.",
     "works": "Useful in practice with known caveats; check outputs.",
@@ -575,6 +575,21 @@
   ],
   "digest": [
     {
+      "id": "2026-12-18-cryoligate-cryo-em-ligand-map-resolvability",
+      "date": "2026-12-18",
+      "kind": "paper",
+      "title": "CryoLigATE: cryo-EM ligand map resolvability",
+      "summary": "A deep-learning method to improve the resolvability of ligands in cryo-EM maps of protein-ligand complexes. No abstract was available, so its performance is unverified.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209283/",
+      "source": "PubMed · J Chem Inf Model",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ligand-affinity"
+      ]
+    },
+    {
       "id": "2026-12-17-sparse-experts-protein-language-model-nature-met",
       "date": "2026-12-17",
       "kind": "paper",
@@ -623,6 +638,36 @@
       "source": "arXiv",
       "areaIds": [
         "agents"
+      ],
+      "capabilityIds": []
+    },
+    {
+      "id": "2026-12-17-mahler-antibody-antigen-kinetics",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "MAHLER: antibody-antigen kinetics",
+      "summary": "An open-source hybrid of metadynamics and inverse-folding models that predicts relative antibody-antigen residence times across point-mutant families. It reports screening-grade accuracy at about 4 minutes per prediction on one A100 after antigen-specific setup. This is a preprint, and its scope is limited to mutant series.",
+      "url": "https://doi.org/10.64898/2026.06.10.731383",
+      "source": "bioRxiv",
+      "areaIds": [
+        "structure",
+        "design"
+      ],
+      "capabilityIds": [
+        "structure.ligand-affinity",
+        "design.antibodies"
+      ]
+    },
+    {
+      "id": "2026-12-17-stamps-generative-signal-peptides",
+      "date": "2026-12-17",
+      "kind": "paper",
+      "title": "STAMPS: generative signal peptides",
+      "summary": "A transformer fine-tuned on about 6,000 mammalian signal peptides designs new sequences that beat the IgK leader for secreting EGFP in HEK293T and CHO cells. It is a preprint with a narrow, practical protein-engineering use.",
+      "url": "https://doi.org/10.1101/2025.11.20.689577",
+      "source": "bioRxiv",
+      "areaIds": [
+        "design"
       ],
       "capabilityIds": []
     },
@@ -1109,6 +1154,21 @@
       ]
     },
     {
+      "id": "2026-12-01-review-ai-in-genome-design-and-synthesis",
+      "date": "2026-12-01",
+      "kind": "paper",
+      "title": "Review: AI in genome design and synthesis",
+      "summary": "A review in Yi Chuan on the shift from reading and writing genomes to generating them with AI. It is context for the genome-generation capability and gives no new evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205911/",
+      "source": "PubMed · Yi Chuan",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": [
+        "genomics.generation"
+      ]
+    },
+    {
       "id": "2026-11-30-foundation-model-guided-single-cell-mapping-in-m",
       "date": "2026-11-30",
       "kind": "paper",
@@ -1154,6 +1214,34 @@
       ]
     },
     {
+      "id": "2026-11-30-dcap-protac-degradation-prediction",
+      "date": "2026-11-30",
+      "kind": "paper",
+      "title": "DCAP-PROTAC degradation prediction",
+      "summary": "A model that uses conformational-landscape-aware protein representations to predict PROTAC-induced degradation. Only the title was available, so the accuracy and generalisation are unknown.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205910/",
+      "source": "PubMed · Bioinformatics",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.ensembles"
+      ]
+    },
+    {
+      "id": "2026-11-23-contexttad-tad-calling-from-hi-c",
+      "date": "2026-11-23",
+      "kind": "paper",
+      "title": "ContextTAD: TAD calling from Hi-C",
+      "summary": "A context-aware boundary-learning method for calling topologically associating domains from Hi-C contact maps, published in Nucleic Acids Research. It is an incremental method with no abstract available.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208974/",
+      "source": "PubMed · Nucleic Acids Res",
+      "areaIds": [
+        "genomics"
+      ],
+      "capabilityIds": []
+    },
+    {
       "id": "2026-11-05-geometric-deep-learning-for-enzyme-kinetic-chang",
       "date": "2026-11-05",
       "kind": "paper",
@@ -1191,6 +1279,21 @@
         "genomics"
       ],
       "capabilityIds": []
+    },
+    {
+      "id": "2026-09-08-prioritizing-important-residues-for-structure-pr",
+      "date": "2026-09-08",
+      "kind": "paper",
+      "title": "Prioritizing important residues for structure prediction",
+      "summary": "A Commun Biol paper reports that using protein language models to weight important residues improves structure prediction accuracy. Only the title was seen, so the size of the gain is unclear. Monomer prediction is already rated routine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199462/",
+      "source": "PubMed · Commun Biol",
+      "areaIds": [
+        "structure"
+      ],
+      "capabilityIds": [
+        "structure.monomer"
+      ]
     },
     {
       "id": "2026-09-01-rentosertib-ph3-dosing",
